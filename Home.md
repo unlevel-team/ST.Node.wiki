@@ -2,6 +2,33 @@
 Open source IoT network and framework...
 
 
+## About ST Node
+
+'ST Node' is the part of the 'ST system' where 'ST Sensors' and 'ST Actuators' are connected.
+
+Is remotely managed by the 'ST Server' using control messages over 'ST Network'.
+
+
+
+## How to
+
+1. Only sometimes... update required NodeJS modules 
+`npm update`
+
+2. Update configuration (or not) 
+at `conf/nodeconfig.json`
+
+3. `npm start`
+CLI (ctrl+C to exit) {Not a good idea: read notes}
+exit: for shutdown Node
+
+### Notes
+
+* Robot of **CylonJS library** working as sensor or actuator is done usign extensible classes SensorEngine or ActuatorEngine.
+* The Mini-CLI of OCnode has anormal behaviour because of the **CylonJS keyboard driver** is used for sensor tests...
+* The **correct methods for close the Node** are the CLI command "exit" or receive a shutdown control message from server... * * There could be problems if closed with Crtl+C due to third party processes like CylonJS Robots (keyboard driver).
+
+
 ## Logic diagrams
 
 [ST Node components diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKUWlVZzBqaFd6MDA/view?usp=sharing)
