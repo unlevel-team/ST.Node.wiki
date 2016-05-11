@@ -1,5 +1,8 @@
-Welcome to the STNode wiki!
+# SomeThings Node wiki!
+Open source IoT network and framework...
 
+
+## Logic diagrams
 
 [ST Node components diagram (Layer 1)](https://drive.google.com/file/d/0B1HZESdjmulKUWlVZzBqaFd6MDA/view?usp=sharing)
 
