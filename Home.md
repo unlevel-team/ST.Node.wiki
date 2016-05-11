@@ -20,6 +20,7 @@ at `conf/nodeconfig.json`
 
 3. `npm start`
 CLI (ctrl+C to exit) {Not a good idea: read notes}
+
 * exit: for shutdown Node
 
 ### Notes
