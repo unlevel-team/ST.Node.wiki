@@ -27,7 +27,8 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 
 * Robot of **CylonJS library** working as sensor or actuator is done usign extensible classes SensorEngine or ActuatorEngine.
 * The Mini-CLI of STnode has anormal behaviour because of the **CylonJS keyboard driver** is used for sensor tests...
-* The **correct methods for close the Node** are the CLI command "exit" or receive a shutdown control message from server... * * There could be problems if closed with Crtl+C due to third party processes like CylonJS Robots (keyboard driver).
+* The **correct methods for close the Node** are the CLI command "exit" or receive a shutdown control message from server... 
+* There could be problems if closed with Crtl+C due to third party processes like CylonJS Robots (keyboard driver).
 
 
 ## Logic diagrams
