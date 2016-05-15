@@ -13,9 +13,9 @@ Is remotely managed by the 'ST Server' using control messages over 'ST Network'.
 ## How to
 
 1. Only sometimes... update required NodeJS modules 
-`npm update`
+ `npm update`
 
-`npm install --production` for production environments... 
+ `npm install --production` for production environments... 
 
 2. Update configuration (or not) 
 at `conf/nodeconfig.json`
