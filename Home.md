@@ -28,7 +28,7 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 
 ### How to dev...
 
-1. `npm run startdev` for run the code in ES6 at `/lib`
+1. `npm run startdev` for run the ES6 code at `/lib`
 
 2. `npm run toES5` for transpile to ES5 at `/lib_es5`
 
