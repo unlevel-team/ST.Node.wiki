@@ -45,7 +45,7 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 
 [ST Node components diagram (Layers 1 & 2)](https://drive.google.com/file/d/0B1HZESdjmulKUWlVZzBqaFd6MDA/view?usp=sharing)
 
-[ST Node class diagram](https://drive.google.com/open?id=0B1HZESdjmulKTVhSdS1hZ3ZYVWc)
+[ST Node class diagram](https://drive.google.com/open?id=0B1HZESdjmulKTWNGSkFUTlVyd2s)
 
 
 ## References
