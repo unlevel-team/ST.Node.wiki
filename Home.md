@@ -47,6 +47,7 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 
 [ST Node class diagram](https://drive.google.com/open?id=0B1HZESdjmulKSjlKQnIzZTlvaHM)
 
+[ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKaW5FbGI0Q2hXZkk)
 
 ## References
 
