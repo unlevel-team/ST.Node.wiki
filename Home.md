@@ -9,7 +9,7 @@ Open source IoT network and framework...
 Is remotely managed by the 'ST Server' using control messages over 'ST Network'.
 
 
-> [SomeThings Server](https://github.com/unlevel-team/STServer) 
+> [SomeThings Server](https://github.com/unlevel-team/ST.Server) 
 
 ## How to
 
