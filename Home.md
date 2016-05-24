@@ -10,6 +10,9 @@ Is remotely managed by the 'ST Server' using control messages over 'ST Network'.
 
 
 > [SomeThings Server](https://github.com/unlevel-team/ST.Server) 
+> 
+> [SomeThings Network](https://github.com/unlevel-team/ST.Network) 
+
 
 ## How to
 
@@ -48,7 +51,6 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 
 [ST Node class diagram](https://drive.google.com/open?id=0B1HZESdjmulKSjlKQnIzZTlvaHM)
 
-[ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKWVhmSGVoMWtSdWc)
 
 ## References
 
