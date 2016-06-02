@@ -55,3 +55,5 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 ## References
 
 * [cylonjs](https://cylonjs.com/)
+
+*  [IBM developer recipes for devices... (developer.ibm.com)](https://developer.ibm.com/recipes/tag/device/)
