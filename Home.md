@@ -11,6 +11,8 @@ Is remotely managed by the 'ST Server' using control messages over 'ST Network'.
 
 > [SomeThings Server](https://github.com/unlevel-team/ST.Server) 
 > 
+> [SomeThings Engines](https://github.com/unlevel-team/ST.Engines) 
+> 
 > [SomeThings Network](https://github.com/unlevel-team/ST.Network) 
 
 
