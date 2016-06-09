@@ -4,7 +4,7 @@ Open source IoT network and framework...
 
 ## About ST Node
 
-'ST Node' is the part of the 'ST system' where 'ST Sensors' and 'ST Actuators' are connected.
+'ST Node' is the part of the 'ST system' where 'ST Engines' are connected.
 
 Is remotely managed by the 'ST Server' using control messages over 'ST Network'.
 
