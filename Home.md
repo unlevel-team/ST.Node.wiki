@@ -59,3 +59,8 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 * [cylonjs](https://cylonjs.com/)
 
 *  [IBM developer recipes for devices... (developer.ibm.com)](https://developer.ibm.com/recipes/tag/device/)
+
+
+## Related projects
+
+* [Web of Things Framework for NodeJS (github.com)](https://github.com/w3c/web-of-things-framework)
