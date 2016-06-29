@@ -47,7 +47,10 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 * There could be problems if closed with Crtl+C due to third party processes like CylonJS Robots (keyboard driver).
 
 
-## Logic diagrams
+## Documents
+* [SomeThings documents (bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
+
+### Logic diagrams
 
 [ST Node components diagram (Layers 1 & 2)](https://drive.google.com/file/d/0B1HZESdjmulKUWlVZzBqaFd6MDA/view?usp=sharing)
 
