@@ -38,6 +38,7 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 
 2. `npm run toES5` for transpile to ES5 at `/lib_es5`
 
+3. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
 
 ### Notes
 
