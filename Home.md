@@ -18,15 +18,20 @@ Is remotely managed by the 'ST Server' using control messages over 'ST Network'.
 
 ## How to
 
-1. Only sometimes... update required NodeJS modules 
+1. Install required NodeJS modules 
+ `npm install`
+
+ `npm install --production` for production environments... 
+
+2. Only sometimes... update required NodeJS modules 
  `npm update`
 
  `npm update --production` for production environments... 
 
-2. Update configuration (or not) 
+3. Update configuration (or not) 
 at `conf/nodeconfig.json`
 
-3. `npm start`
+4. `npm start`
 CLI (ctrl+C to exit) {Not a good idea: read notes}
 
 * exit: for shutdown Node
@@ -38,7 +43,10 @@ CLI (ctrl+C to exit) {Not a good idea: read notes}
 
 2. `npm run toES5` for transpile to ES5 at `/lib_es5`
 
-3. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
+3. `npm run start` for run the ES5 code at `/lib_es5`
+
+4. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
+
 
 ### Notes
 
