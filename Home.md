@@ -34,6 +34,15 @@ at `conf/nodeconfig.json`
 4. `npm start`
 CLI (ctrl+C to exit) {Not a good idea: read notes}
 
+<pre>
+program arguments (with --)...
+
+- configfile
+  Configuration file for node
+  (ex: npm start --configfile conf/nodeconfig-2.json)
+
+</pre>
+
 * exit: for shutdown Node
 
 
